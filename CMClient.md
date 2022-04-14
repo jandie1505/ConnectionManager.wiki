@@ -1,4 +1,3 @@
-# CMClient
 The CMClient is either created on the server side as CMSClient by the server or created as CMCClient on the client side by the user.
 A CMClient manages a socket, fires events to its EventListener and manages the input and output streams of the socket.
 
