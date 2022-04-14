@@ -6,7 +6,7 @@ When creating the CMSServer, you simply need to specify the port on which the CM
 ## Client Management
 The CMSServer manages CMSClients. One CMSClient is created per connection to the server. Closed CMSClients are removed automatically. A list of all CMSClients can be obtained with `CMSServer#getClientList()`. Clients are automatically assigned a unique ID by the server. With `CMSServer#getClientById(UUID)` you get a client with a specific UUID.
 
-# Listening for connections
+## Listening for connections
 The CMSServer does not listen for connections by default. `CMSServer#startListen()` enables listening for incoming connections. A CMSClient is then created for each incoming connection. With `CMSServer#stopListen()` listening for connections can be stopped again. This does not change already existing connections.
 
 ## EventListeners
