@@ -8,7 +8,7 @@ The CMClient manages one socket. You can get the socket with `CMClient#getSocket
 The CMClient fires events to its EventListener. An EventListener can be added with `CMClient#addEventListener`. With `CMClient#removeEventListener` they can be removed again and with `CMClient#.getListeners` a list with the EventListeners is returned. EventListeners are of type `CMClientEventListener`. ConnectionManager also has the `CMListenerAdapter`, which simplifies the creation of an EventListener.
 
 ## Threads
-By default, the CMClient has 2 threads, the ManagerThread and the EventQueueThread. In addition, the InputStream has another thread, and the MultiStreamHandler also creates another thread if it is activated. These threads are automatically managed and terminated as soon as the client is closed with` CMClient#close`.
+By default, the CMClient has 2 threads, the ManagerThread and the EventQueueThread. In addition, the InputStream has another thread, and the MultiStreamHandler also creates another thread if it is activated. These threads are automatically managed and terminated as soon as the client is closed with `CMClient#close`.
 
 ## InputStream
 The InputStream of the CMClient is a copy of the InputStream of the socket. It works in the same way as the InputStream of the socket. By calling `CMInputStream#read` the current thread waits until a byte is received and then returns it as int (0-255).
